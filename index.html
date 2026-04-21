@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>流程图可视化</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="info">
+            <h1>流程图可视化</h1>
+            <div id="controls">
+                <button id="addNodeBtn">添加节点</button>
+                <button id="connectBtn">连接节点</button>
+                <button id="animateBtn">流程动画</button>
+                <button id="exportBtn">导出</button>
+            </div>
+            <div id="nodeInfo"></div>
+        </div>
+        <canvas id="canvas"></canvas>
+        <div id="tooltip"></div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
